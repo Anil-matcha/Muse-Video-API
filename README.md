@@ -6,6 +6,7 @@ Python, JavaScript and curl examples for **Meta Muse Video 2** on Muapi: text-to
 
 ## Related Projects
 
+- [Muse Video API on Hugging Face](https://huggingface.co/Muapi/Muse-Video-API)
 - [MuAPI](https://muapi.ai) — Unified API for image, video, and audio generation across hundreds of AI models.
 - [awesome-ai-video-models](https://github.com/Anil-matcha/awesome-ai-video-models) — model, API and price comparison list for AI video
 - [AI-Video-API](https://github.com/Anil-matcha/AI-Video-API) — compare AI video endpoints on Muapi
