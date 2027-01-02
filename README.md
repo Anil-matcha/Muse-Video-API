@@ -4,6 +4,17 @@ Python, JavaScript and curl examples for **Meta Muse Video 2** on Muapi: text-to
 
 [Muse Video 2 API landing page](https://muapi.ai/muse-video) · [API reference](https://muapi.ai/docs/api-reference) · [Playground](https://muapi.ai/playground/muse-video-2-text-to-video) · [Create an API key](https://muapi.ai/access-keys) · [muapi.ai](https://muapi.ai)
 
+<!-- packages:start -->
+## 📦 Install
+
+| Model | Use | Install |
+| --- | --- | --- |
+| Muse Video 2 | JavaScript / TypeScript | [`npm install muse-video-2-api`](https://www.npmjs.com/package/muse-video-2-api) |
+| Muse Video 2 | n8n | community node [`n8n-nodes-muse-video-2-api`](https://www.npmjs.com/package/n8n-nodes-muse-video-2-api) |
+
+These call MuAPI's hosted API, which needs a [key](https://muapi.ai/access-keys); every run is billed.
+<!-- packages:end -->
+
 ## Related Projects
 
 - [Muse Video API on Hugging Face](https://huggingface.co/Muapi/Muse-Video-API)
